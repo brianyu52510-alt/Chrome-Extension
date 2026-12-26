@@ -3,14 +3,20 @@
     <title>Extension's Popup</title>
     <style type="text/css">
       body {
-        margin: 100px;
+        width: 250px;
+        height: 300px; 
         white-space: nowrap;
       }
 
       #container {
-        align-items: center;
+        align-items: stretch;
         display: flex;
-        justify-content: space-between;
+        flex-direction: column;
+        justify-content: flex-start;
+      }
+
+      h2 {
+        text-align: center;
       }
 
       .start {
@@ -26,9 +32,8 @@
 
   <body>
     <div id="container">
-      <button class="start">
-        Render App
-      </button>
+      <h1>Blazey</h1>
+      <h2>Wow This is my Web</h2>
     </div>
   </body>
 </html>
