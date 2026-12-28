@@ -1,5 +1,5 @@
 {
-  "name": "extension-name",
+  "name": "Chrome Extension",
   "version": "0.1.0",
   "description": "Description",
   "main": "src/js/main.js",
